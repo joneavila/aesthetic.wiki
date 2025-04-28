@@ -54,6 +54,9 @@ love src
 
 **Note:** Environment variables are defined in the [launch script](https://github.com/joneavila/aesthetic/blob/main/mux_launch.sh). The theme creation feature expects muOS system paths and thus is only functional on muOS handhelds, although you may debug other UI aspects and functionality on your machine.
 
+- [ ] How to test modals if they're only displayed when creating themes?
+- [ ] You should probably have tests, but no one does that.
+
 ## Utility Scripts
 
 The `utils/` directory contains several scripts, including:
