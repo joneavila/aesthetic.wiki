@@ -1,5 +1,3 @@
-## LÖVE Binaries and Compilation
-
 Pre-compiled LÖVE binaries and libraries are included in the repository. See [LICENSE](https://github.com/joneavila/aesthetic/blob/main/bin/LICENSE.txt) for details.
 
 For compiling LÖVE, see [PortMaster – Development Guide](https://portmaster.games/porting.html#löve-love2d). Below are the commands I used on an Ubuntu 64-bit Arm VM:
