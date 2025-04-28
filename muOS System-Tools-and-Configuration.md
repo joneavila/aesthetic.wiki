@@ -1,6 +1,4 @@
-# muOS System Tools and Configuration
-
-## System Scripts
+## muOS System Scripts
 
 muOS uses various scripts to perform system actions on the fly. For example, `extract.sh` extracts archives and installs packages.
 

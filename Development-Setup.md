@@ -1,5 +1,3 @@
-# Development Setup
-
 ## Building
 
 1. Connect your handheld to your network via *Configuration* > *Wi-Fi Network* and note its IP address.
@@ -32,7 +30,7 @@
     ./build.sh --clean ~/.ssh/id_ed25519 192.168.68.123
     ```
 
-## Development Environment Setup
+### Development Environment Setup
 
 Aesthetic can be tested locally on any platform with LÖVE installed. Set up your development environment as follows:
 

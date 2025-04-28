@@ -1,4 +1,4 @@
-# LÖVE Binaries and Compilation
+## LÖVE Binaries and Compilation
 
 Pre-compiled LÖVE binaries and libraries are included in the repository. See [LICENSE](https://github.com/joneavila/aesthetic/blob/main/bin/LICENSE.txt) for details.
 

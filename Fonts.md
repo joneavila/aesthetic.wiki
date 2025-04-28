@@ -1,5 +1,3 @@
-# Fonts
-
 ## Font Selection
 
 When choosing fonts for applications or themes, consider fonts that support multiple languages beyond English. Check [muOS translation status](https://hosted.weblate.org/projects/muos/mux/) for supported languages and translation status.
