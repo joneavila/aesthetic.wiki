@@ -6,7 +6,7 @@ This wiki provides development documentation and resources for contributing to t
 
 ## TOC
 
-- [Development Setup](Development-Setup.md)
-- [LÖVE Binaries and Compilation](LÖVE-Binaries-and-Compilation.md)
-- [muOS System Tools and Configuration](muOS-System-Tools-and-Configuration.md)
-- [Fonts](Fonts.md)
+- [Development Setup](Development-Setup)
+- [LÖVE Binaries and Compilation](LÖVE-Binaries-and-Compilation)
+- [muOS System Tools and Configuration](muOS-System-Tools-and-Configuration)
+- [Fonts](Fonts)
