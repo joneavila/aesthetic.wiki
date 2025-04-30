@@ -47,6 +47,7 @@ export ROOT_DIR="some/path"
 export TEMPLATE_DIR="some/path"
 
 # Launch the application
+cd ..
 love src
 ```
 
