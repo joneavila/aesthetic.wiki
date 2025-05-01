@@ -1,12 +1,12 @@
-## Font Selection
+## To Consider When Choosing Fonts
 
 When choosing fonts for applications or themes, consider fonts that support multiple languages beyond English. Check [muOS translation status](https://hosted.weblate.org/projects/muos/mux/) for supported languages and translation status.
 
-## Header and Footer Fonts
+## Setting Header and Footer Fonts
 
 To set different fonts for the header and footer sections, add the font files `font/footer/default.bin` and `font/header/default.bin` to your generated themes. See: [muOS Themes > Custom Fonts](https://muos.dev/themes/fonts.html)
 
-## Font Conversion
+## Converting Fonts to Binary Format (`.bin`)
 
 Convert font files to the required binary format using the provided [script](https://todo-link.com):
 
@@ -14,7 +14,7 @@ Convert font files to the required binary format using the provided [script](htt
 ./utils/convert_font_to_binary.sh <path-to-font> [size]
 ```
 
-## Font Size Optimization
+## Optimizing Font File Sizes
 
 Reduce font file sizes by including only the necessary glyphs:
 

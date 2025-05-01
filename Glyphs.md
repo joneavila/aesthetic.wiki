@@ -1,4 +1,4 @@
-## Glyph Generation
+## Creating Glyphs from Icon Sets
 
 Theme glyphs are primarily sourced from Lucide icons, with select glyphs (such as Wi-Fi and Bluetooth headers) taken from Material Icons.
 

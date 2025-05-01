@@ -1,6 +1,6 @@
-**Aesthetic** is a [muOS](https://muos.dev/) application for creating themes directly on your handheld, built with Lua and LÖVE.
+The Aesthetic wiki is a guide for contributors to the project, muOS application developers, and muOS theme creators.
 
-**This wiki provides helpful information for contributors and muOS application developers and theme creators.**
+**Aesthetic** is a [muOS](https://muos.dev/) application for creating themes directly on your handheld, built with Lua and LÖVE.
 
 ## Getting Started
 

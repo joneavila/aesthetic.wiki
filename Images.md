@@ -1,3 +1,5 @@
+## General Information about Images
+
 Images for boot, reboot, and shutdown are generated in-app using Lucide icons and the TÖVE library.
 
 Most images should be PNGs with transparency. muOS will apply the theme's background color behind transparent areas.

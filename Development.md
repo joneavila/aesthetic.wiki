@@ -1,3 +1,26 @@
+## Local Development (macOS, Linux)
+
+Aesthetic can be tested locally on any platform with LÖVE installed. Set up your development environment as follows:
+
+```bash
+# Clone the repository
+git clone http://github.com/joneavila/aesthetic
+cd aesthetic
+
+# Make the script executable
+chmod +x dev_launch.sh
+
+# Run the script with default window size (640x480)
+./dev_launch.sh
+
+# Or specify a custom window size
+./dev_launch.sh 800x600
+```
+
+The script supports both macOS and Linux and creates a `.dev` directory in the root of the repository to simulate a muOS environment.
+
+**Note:** The theme creation feature expects muOS system paths and thus is only functional on muOS handhelds.
+
 ## Building and Deploying
 
 1. Connect your handheld to your network via *Configuration* > *Wi-Fi Network* and note its IP address.
@@ -45,40 +68,6 @@ To manually identify *most* files from previous installations, SSH into the hand
 ```bash
 find / \( -type f -o -type d \) -iname "*aesthetic*" 2>/dev/null
 ```
-
-## Local Development (macOS, Linux)
-
-Aesthetic can be tested locally on any platform with LÖVE installed. Set up your development environment as follows:
-
-```bash
-# Clone the repository
-git clone http://github.com/joneavila/aesthetic
-cd aesthetic
-
-# Make the script executable
-chmod +x dev_launch.sh
-
-# Run the script with default window size (640x480)
-./dev_launch.sh
-
-# Or specify a custom window size
-./dev_launch.sh 800x600
-```
-
-The script supports both macOS and Linux and creates a `.dev` directory in the root of the repository to simulate a muOS environment.
-
-**Note:** The theme creation feature expects muOS system paths and thus is only functional on muOS handhelds.
-
-## Utility Scripts
-
-The `utils/` directory contains several scripts, including:
-
-- `compare_themes.sh` - Compares two muOS themes by analyzing directory structures and file contents
-- `convert_font_to_binary.sh` - Converts font files to binary format for muOS
-- `generate_template_glyphs.py` - Converts SVG icons to PNG format using the glyph map `glyph_map.txt`, which maps output paths for glyph images to input SVG files
-- `print_average_glyph_dimensions.sh` - Calculates the average dimensions of PNG glyphs in a directory, useful for setting the size of generated glyphs
-
-See their documentation for more information.
 
 ## Recommended Code Quality Tools
 
