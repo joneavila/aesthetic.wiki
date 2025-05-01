@@ -46,30 +46,28 @@ To manually identify *most* files from previous installations, SSH into the hand
 find / \( -type f -o -type d \) -iname "*aesthetic*" 2>/dev/null
 ```
 
-## Local Development on macOS
-
-**Note:** Running the application on Windows or Linux is not documented here, but should be a similar process.
+## Local Development (macOS, Linux)
 
 Aesthetic can be tested locally on any platform with LÖVE installed. Set up your development environment as follows:
 
 ```bash
 # Clone the repository
 git clone http://github.com/joneavila/aesthetic
-cd aesthetic/src
+cd aesthetic
 
-# Create a symlink to `assets`
-ln -s ../assets assets
+# Make the script executable
+chmod +x dev_launch.sh
 
-# Export required environment variables
-export ROOT_DIR="some/path"
-export TEMPLATE_DIR="some/path"
+# Run the script with default window size (640x480)
+./dev_launch.sh
 
-# Launch the application
-cd ..
-love src
+# Or specify a custom window size
+./dev_launch.sh 800x600
 ```
 
-**Note:** Environment variables are defined in the [launch script](https://github.com/joneavila/aesthetic/blob/main/mux_launch.sh). The theme creation feature expects muOS system paths and thus is only functional on muOS handhelds, although you may debug other UI aspects and functionality on your machine.
+The script supports both macOS and Linux and creates a `.dev` directory in the root of the repository to simulate a muOS environment.
+
+**Note:** The theme creation feature expects muOS system paths and thus is only functional on muOS handhelds.
 
 ## Utility Scripts
 
