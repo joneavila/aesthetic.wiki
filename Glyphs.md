@@ -7,8 +7,8 @@ The standard muOS theme glyph measures approximately 22x19 pixels, determined us
 ### Creating Glyphs from Lucide
 
 1. Download the SVG with:
-   - Stroke width: 2.5px
-   - Size: 28px
+   - Stroke width 2.5px, size 28px (all glyphs using Lucide)
+   - Stroke width 1.75px, size 48px (`hex.lua` button icons)
 2. Save the SVGs in `assets/icons/lucide/glyph`.
 3. Update the mapping file `utils/glyph_map.txt` with the new glyphs.
 4. Run `utils/generate_template_glyphs.py` to generate the PNG glyphs into the `assets/icons/glyph` directory.
