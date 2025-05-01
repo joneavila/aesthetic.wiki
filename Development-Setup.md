@@ -1,4 +1,4 @@
-## Building
+## Building and Deploying
 
 1. Connect your handheld to your network via *Configuration* > *Wi-Fi Network* and note its IP address.
 1. Enable SFTP access via *Configuration* > *Web Services* > *SFTP + Filebrowser*. The default credentials are `root` for both username and password.
@@ -30,7 +30,25 @@
     ./build.sh --clean ~/.ssh/id_ed25519 192.168.68.123
     ```
 
-### Development Environment Setup
+## Clean Installation
+
+When installing a new version of the application, old files are not automatically removed from the handheld. While this typically does not cause issues (as the new code no longer references these files), you can perform a clean installation using the `--clean` flag with the build script, e.g.:
+
+```bash
+./build.sh --clean ~/.ssh/id_ed25519 192.168.68.123
+```
+
+The files to be deleted during clean installation are specified in the build script, covering both SD1 and SD2 locations.
+
+To manually identify *most* files from previous installations, SSH into the handheld and use `find` to list all files and directories containing `aesthetic` in their name (case-insensitive):
+
+```bash
+find / \( -type f -o -type d \) -iname "*aesthetic*" 2>/dev/null
+```
+
+## Local Development on macOS
+
+**Note:** Running the application on Windows or Linux is not documented here, but should be a similar process.
 
 Aesthetic can be tested locally on any platform with LÖVE installed. Set up your development environment as follows:
 
@@ -53,9 +71,6 @@ love src
 
 **Note:** Environment variables are defined in the [launch script](https://github.com/joneavila/aesthetic/blob/main/mux_launch.sh). The theme creation feature expects muOS system paths and thus is only functional on muOS handhelds, although you may debug other UI aspects and functionality on your machine.
 
-- [ ] How to test modals if they're only displayed when creating themes?
-- [ ] You should probably have tests, but no one does that.
-
 ## Utility Scripts
 
 The `utils/` directory contains several scripts, including:
@@ -75,7 +90,7 @@ See their documentation for more information.
 
 Add libraries to `.luacheckrc` to ignore these files and keep them as-is. You can also add `---@diagnostic disable: <warning-name>` to specific files to suppress language server warnings.
 
-## Logging
+## Logging and Debugging
 
 The application sets up logging by redirecting output to a text file, this is done in the launch script. To print the latest log:
 
