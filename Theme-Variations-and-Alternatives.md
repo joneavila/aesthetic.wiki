@@ -1,16 +1,42 @@
-The theme template adheres to the latest muOS default theme structure. For details, see the [muOS – *Themes*](https://muos.dev/themes) documentation.
+## muOS Theme Structure
 
-Resolutions from [this Discord thread](https://discord.com/channels/1152022492001603615/1183965106988666980/1355274684199079946):
+Custom themes must follow the muOS theme structure to ensure compatibility. For details, see the [muOS Themes documentation](https://muos.dev/themes).
 
-```text
-- 640x480 : rg35xx and rg40xx devices, standard base resolution
-- 720x720 : rgcubexx
-- 720x480 : rg34xx/480p HDMI
-- 720x576 : 576p HDMI
-- 1280x720 : TrimUI Smart Pro/720p HDMI
-- 1024x768 : TrimUI Brick
+## Support for Alternate Themes
+
+To enable alternates for your theme, create an `active.txt` file. For details, see the [muOS Themes documentation](https://muos.dev/themes/theme_alternative.html#active-text).
+
+## Support for Different Resolutions
+
+Your theme can target various devices with these supported screen resolutions:
+
+- **640x480** – RG35X and RG40XX devices (standard base resolution)
+- **720x720** – RG CubeXX
+- **720x480** – RG34XX/480p HDMI
+- **720x576** – 576p HDMI
+- **1280x720** – TrimUI Smart Pro/720p HDMI
+- **1024x768** – TrimUI Brick
+
+*Source: [Discord discussion thread](https://discord.com/channels/1152022492001603615/1183965106988666980/1355274684199079946)*
+
+### Implementation Methods
+
+There are two main approaches to handle different screen resolutions:
+
+See the application's LÖVE configuration file. The LÖVE configuration file sets the default resolution to 640x480, but the additional settings allow the application to scale to different resolutions. The `love.load`function stores the actual dimensions to state by reading them using `love.graphics`:
+
+```lua
+state.screenWidth, state.screenHeight = love.graphics.getDimensions()
 ```
 
-## Alternate Themes
+Alternatively, you can use the muOS `GET_VAR` function to get the screen dimensions when launching the application then pass the width and height as arguments:
 
-Create `active.txt` if alternate themes are enabled: <https://muos.dev/themes/theme_alternative.html#active-text>
+```bash
+WIDTH=$(GET_VAR device mux/width)
+HEIGHT=$(GET_VAR device mux/height)
+love . --screen-width $WIDTH --screen-height $HEIGHT
+```
+
+### UI Scaling Considerations
+
+In addition, certain UI elements must be drawn considering the screen resolution, for example, font size is calculated based on the screen resolution.
