@@ -35,3 +35,9 @@ The standard muOS theme glyph measures approximately 22x19 pixels, determined us
 
 - The mapping file `utils/glyph_map.txt` contains comments indicating where each glyph is used throughout the system.
 - For more information on utility scripts and development setup, refer to the [Development-Setup](Development-Setup) page.
+
+### Application Glyphs
+
+An application's glyph can be overwritten by copying the glyph to the `active` theme directory, e.g., Aesthetic's glyph:
+
+`/opt/muos/default/MUOS/theme/active/glyph/muxapp/aesthetic.png`
