@@ -15,7 +15,7 @@ cat > "$OUTPUT_FILE" << EOF
 EOF
 
 # First category: Development
-development_files=("Development.md" "Theme-Development.md" "Tools-and-Utilities.md" "muOS-System-Information.md")
+development_files=("Application-Development.md" "Theme-Development.md" "Tools-and-Utilities.md" "muOS-System-Information.md")
 
 for file in "${development_files[@]}"; do
     if [ -f "$WIKI_DIR/$file" ]; then

@@ -4,13 +4,13 @@
 
 ### Development
 
-- [Development](Development)
-  - [Local Development (macOS, Linux)](Development#local-development-macos-linux)
-  - [Building and Deploying](Development#building-and-deploying)
-  - [Clean Installation](Development#clean-installation)
-  - [Project Structure](Development#project-structure)
-  - [Recommended Code Quality Tools](Development#recommended-code-quality-tools)
-  - [Logging and Debugging](Development#logging-and-debugging)
+- [Application Development](Application-Development)
+  - [Local Development (macOS, Linux)](Application-Development#local-development-macos-linux)
+  - [Building and Deploying](Application-Development#building-and-deploying)
+  - [Clean Installation](Application-Development#clean-installation)
+  - [Project Structure](Application-Development#project-structure)
+  - [Recommended Code Quality Tools](Application-Development#recommended-code-quality-tools)
+  - [Logging and Debugging](Application-Development#logging-and-debugging)
 - [Theme Development](Theme-Development)
   - [Support for Alternate Themes](Theme-Development#support-for-alternate-themes)
   - [Approaches to Handle Different Resolutions](Theme-Development#approaches-to-handle-different-resolutions)
@@ -43,3 +43,4 @@
 - [Images](Images)
   - [General Information about Images](Images#general-information-about-images)
   - [Boot Image](Images#boot-image)
+
