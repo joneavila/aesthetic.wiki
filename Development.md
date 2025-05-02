@@ -1,25 +1,27 @@
 ## Local Development (macOS, Linux)
 
-Aesthetic can be tested locally on any platform with LÖVE installed. Set up your development environment as follows:
+Aesthetic can be tested locally on macOS and Linux with LÖVE installed ([download](https://love2d.org/#download)). Set up your development environment as follows:
 
 ```bash
 # Clone the repository
 git clone http://github.com/joneavila/aesthetic
 cd aesthetic
 
-# Make the script executable
+# Make the launch script executable
 chmod +x dev_launch.sh
 
-# Run the script with default window size (640x480)
+# Run the script with default window size
 ./dev_launch.sh
-
 # Or specify a custom window size
-./dev_launch.sh 800x600
+#   ./dev_launch.sh 720x720
 ```
 
-The script supports both macOS and Linux and creates a `.dev` directory in the root of the repository to simulate a muOS environment.
+The script creates a `.dev` directory in the root of the repository to simulate a muOS environment. This directory, combined with environment variables set by the script, allows you to generate themes locally. The `.dev` directory has the following structure:
 
-**Note:** The theme creation feature expects muOS system paths and thus is only functional on muOS handhelds.
+- `.dev/logs/` - Log files
+- `.dev/opt/muos/config/version.txt` – Simulated muOS version file
+- `.dev/opt/muos/device/current/script/led_control.sh` – Simulated muOS LED control script
+- `.dev/run/muos/storage/themes/` – Simulated muOS themes storage (generated themes are stored here)
 
 ## Building and Deploying
 
