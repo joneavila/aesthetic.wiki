@@ -71,33 +71,41 @@ To manually identify *most* files from previous installations, SSH into the hand
 find / \( -type f -o -type d \) -iname "*aesthetic*" 2>/dev/null
 ```
 
-## Project Structure
+## Project Structure and Core Files
 
 Aesthetic uses a modular architecture of self-contained Lua modules, each exporting a table of functions and managing its own state. These modules communicate via a global state. A screen state machine manages transitions between views. Reusable UI components and utility functions help with common tasks.
 
-### Core Files
-
-- `main.lua` – Entry point, initializes the state, loads screens, and sets up the application lifecycle
-- `state.lua` – Centralizes application-wide state management, storing configuration and theme parameters
-- `screens.lua` – Manages screen transitions and lifecycle events between different application views
-- `input.lua` – Handles user input from gamepad and keyboard
-- `colors.lua` – Defines color schemes and palettes used throughout the application
-- `controls.lua` – Maps physical controls to application functions
-- `paths.lua` – Manages file system paths for assets and configuration files
-- `theme_creator.lua` – Core functionality for theme creation and export
-
-### Directory Structure
-
-- `.github/` - Assets used for the GitHub repository
-- `assets/` - Static resources used in the application and generated themes
-- `src/` - Application source code
-  - `src/presets/` - Theme presets to load and create themes from
-  - `src/screens/` - Application views
-  - `src/ui/` - Reusable UI components
-  - `src/utils/` - Helper functions for common operations in the application
-- `utils/` - Various scripts for development tasks outside the application
-- `build.sh` - Build script for packaging the application
-- `dev_launch.sh` - Launch script for development
+- 📂 `.github/` - Assets used for the GitHub repository
+- 📂 `assets/` - Static resources used in the application and generated themes
+  - 📂 `fonts/`
+  - 📂 `icons/`
+  - 📂 `images/`
+  - 📂 `sounds/`
+- 📂 `bin/` - Binary executables, specifically the LÖVE executable
+- 📂 `lib/` - Shared libraries, specifically the LÖVE and LuaJIT libraries
+- 📂 `src/` - Application source code
+  - 📂 `presets/` - Theme presets
+  - 📂 `screens/` - Application views
+  - 📂 `template/` - Theme templates
+  - 📂 `tove/` - Vector graphics library
+  - 📂 `ui/` - Reusable UI components
+  - 📂 `utils/` - Helper functions for common operations
+  - 📄 `colors.lua` - Color scheme definitions used throughout the application
+  - 📄 `conf.lua` - LÖVE configuration
+  - 📄 `controls.lua` - Control mappings
+  - 📄 `error_handler.lua` - Error handling
+  - 📄 `input.lua` - Input processing, handles user input from gamepad and keyboard
+  - 📄 `main.lua` - Application entry point, initializes the state, loads screens, and sets up the application lifecycle
+  - 📄 `paths.lua` - File system path management, manages file system paths for assets and configuration files
+  - 📄 `screens.lua` - Screen state machine
+  - 📄 `state.lua` - Application-wide state management, storing configuration and theme parameters
+  - 📄 `theme_creator.lua` - Theme creation functionality, core functionality for theme creation and export
+  - 📄 `tween.lua` - Animation utilities
+  - 📄 `version.lua` - Version information
+- 📂 `utils/` - Development utilities and scripts
+- 📄 `build.sh` - Build script for packaging
+- 📄 `dev_launch.sh` - Development launch script
+- 📄 `mux_launch.sh` - muOS launch script
 
 ## Recommended Code Quality Tools
 

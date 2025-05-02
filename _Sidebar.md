@@ -8,7 +8,7 @@
   - [Local Development (macOS, Linux)](Application-Development#local-development-macos-linux)
   - [Building and Deploying](Application-Development#building-and-deploying)
   - [Clean Installation](Application-Development#clean-installation)
-  - [Project Structure](Application-Development#project-structure)
+  - [Project Structure and Core Files](Application-Development#project-structure-and-core-files)
   - [Recommended Code Quality Tools](Application-Development#recommended-code-quality-tools)
   - [Logging and Debugging](Application-Development#logging-and-debugging)
 - [Theme Development](Theme-Development)
@@ -43,4 +43,3 @@
 - [Images](Images)
   - [General Information about Images](Images#general-information-about-images)
   - [Boot Image](Images#boot-image)
-
