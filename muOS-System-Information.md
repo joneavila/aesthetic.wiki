@@ -51,3 +51,19 @@ DEVICE_CONFIG=/opt/muos/device/rgcubexx-h/config.ini
 GLOBAL_CONFIG=/opt/muos/config/config.ini
 ```
 
+## Input System
+
+- [SDL (Simple DirectMedia Layer)](https://www.libsdl.org) is a library that provides hardware abstraction for gamepad controllers and other input devices
+- LÖVE uses SDL for controller input handling and standardizes button names through its [`GamepadButton` API](https://www.love2d.org/wiki/GamepadButton) ("a", "b", "x", "y", "leftshoulder", "rightshoulder", etc.)
+- The [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB) project maintains a database of gamepad mappings to translate physical controller inputs to these standardized buttons, stored in a convinient text file
+- muOS uses this database file, stored in `/usr/lib/gamecontrollerdb.txt`, to map physical gamepad buttons to virtual buttons
+- Aesthetic's launch script exports the environment variable `SDL_GAMECONTROLLERCONFIG_FILE="/usr/lib/gamecontrollerdb.txt"` to specify the mapping database
+- In the example gamepad mapping entry below, `b0`, `b1`, etc. refer to physical buttons on the gamepad, and entries like `a:b0` map the virtual button `a` to physical button `b0`.
+
+    ```text
+    030000007e0500000920000011810000,Nintendo Switch Pro Controller,a:b0,b:b1,back:b9,dpdown:h0.4,dpleft:h0.8,dpright:h0.2,dpup:h0.1,guide:b11,leftshoulder:b5,leftstick:b12,lefttrigger:b7,leftx:a0,lefty:a1,rightshoulder:b6,rightstick:b13,righttrigger:b8,rightx:a2,righty:a3,start:b10,x:b3,y:b2,platform:Linux,
+    ```
+
+- Related files
+  - Aesthetic: `src/input.lua`, `mux_launch.sh`
+  - muOS system: `/opt/muos/device/current/control/hotkey.json`

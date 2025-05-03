@@ -28,6 +28,7 @@
   - [muOS System Scripts](muOS-System-Information#muos-system-scripts)
   - [Environment Variables](muOS-System-Information#environment-variables)
   - [Configuration Files](muOS-System-Information#configuration-files)
+  - [Input System](muOS-System-Information#input-system)
 
 ### Assets & Resources
 
