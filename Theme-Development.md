@@ -39,17 +39,15 @@ Your theme can target various devices with these supported screen resolutions:
 
 ## Setting RGB Lighting
 
-- A theme sets RGB lighting using a `rgbconf.sh` file, located `rgb/rgbconf.sh`
-- Aesthetic creates this file depending on the user's selections in the `rgb.lua` screen
+RGB lighting for your theme is configured through a `rgbconf.sh` file located in the `rgb` directory. This file is a shell script that calls muOS' `led_control.sh` utility with parameters to control the LEDs.
 
-An example, sourced from the default muOS Pixie theme:
+An example from the default muOS Pixie theme:
 
 ```bash
 /opt/muos/device/current/script/led_control.sh 1 76 225 173 1 225 173 1
 ```
 
-- The config file references muOS `led_control.sh` script, used to set RGB lighting
-- The script arguments depend on the LED mode
+While Aesthetic automatically generates this file based on selections in the RGB lighting screen, you can also manually create or modify it. The `led_control.sh` script can be executed directly at any time to adjust lighting, e.g., by running the command above.
 
 ### RGB Modes
 
