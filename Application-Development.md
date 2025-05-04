@@ -55,6 +55,14 @@ The script creates a `.dev` directory in the root of the repository to simulate 
     ./build.sh --clean ~/.ssh/id_ed25519 192.168.68.123
     ```
 
+### Transferring Files
+
+Use `scp` to transfer files between your local machine and the handheld:
+
+```bash
+scp root@<DEVICE-IP>:/remote/path/to/file /local/destination/path
+```
+
 ## Clean Installation
 
 When installing a new version of the application, old files are not automatically removed from the handheld. While this typically does not cause issues (as the new code no longer references these files), you can perform a clean installation using the `--clean` flag with the build script, e.g.:
